@@ -1,0 +1,30 @@
+<div class="header">
+        <div class="logo">
+            <a href="index.html" id="logo-text">airbnb</a>
+        </div>
+        <div class="navigation">
+            <nav id="header-nav">
+                <li id="header-li"><a href="#">Benefits</a></li>
+                <li id="header-li"><a href="#">Specifications</a></li>
+                <li id="header-li"><a href="#">How-to</a></li>
+                <li id="header-li"><a href="#">Contact Us</a></li>
+            </nav>
+        </div>
+        <div>
+            <button id="login-btn">Log In</button>
+        </div>
+    </div>
+
+    <div id="content">
+        <div class="title">
+            <h1 id="big-title">Browse anything.</h1>
+        </div>
+        <div class="container">
+            <div class="place">
+                <img id="place-img" src="/asset/images/Rectangle 4.png" alt="moscow in sunset">
+                <h4 id="place-title">Moscow, Russia</h4>
+                <p id="place-des">Capital of Russia, beautiful city with interesting historical buildings</p>
+                <p id="place-price"><span style="font-weight: bold;">120$</span> per night</p>
+            </div>
+        </div>
+    </div>
