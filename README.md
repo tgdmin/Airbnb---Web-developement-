@@ -1,22 +1,25 @@
-# React + Vite
+# Airbnb Web Development (Under Development)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is an early-stage React + Vite project intended to evolve into an Airbnb-inspired web UI. The codebase already includes some Airbnb-like components and sample listing data, but the main app still renders the default Vite starter screen and does not wire those pieces together yet.
 
-Currently, two official plugins are available:
+## What Exists Now
+- Vite + React app scaffold.
+- Default `src/App.jsx` starter component (counter + Vite/React logos).
+- Basic project wiring and scripts in `package.json` (`dev`, `build`, `lint`, `preview`).
+- Reusable UI components in `components/`:
+  - `Header.jsx`: static top navigation with a Login/Register toggle button.
+  - `Content.jsx`: a listing card (image, title, description, price per night).
+  - `Login.jsx`: login form (currently logs form values to console).
+  - `Register.jsx`: registration form (currently logs form values to console).
+- Sample listing data in `data.js` with image paths, titles, descriptions, and prices.
+- Image assets in `asset/images/` used by the sample data.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## In Development / Planned
+- Replace the starter UI with an Airbnb-style layout and components.
+- Wire `components/` into `src/App.jsx` to render header, listings, and auth views.
+- Build a listings grid using `data.js` and the `Content` card component.
+- Add real page structure (hero/search, listings, footer).
+- Define shared styling and component organization as features grow.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Airbnb---Web-developement-
-# Airbnb---Web-developement-
-# Airbnb---Web-developement-
-# Airbnb---Web-developement-
-# Airbnb---Web-developement-
-# Airbnb---Web-developement-
+## Status
+- Under development. Content and structure will change as features land.
